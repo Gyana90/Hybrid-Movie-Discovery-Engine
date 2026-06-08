@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+env/
+data/ml-100k/
+data/*.zip
+images/*.png
+.env
+.DS_Store
